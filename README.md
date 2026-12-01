@@ -1,51 +1,115 @@
-# Hi 👋 I'm Hamza Eljary
+<div align="center">
 
-🎯 **Software Engineer**  
-📍 1337 Coding School - Essaouira, Morocco
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · heljary</sub></p>
+<h1>H A M Z A E L J A R Y</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Software Engineer</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in ESSAOUIRA MOROCCO · Building at  1337 Coding School </sub></p>
+<p><a href="https://github.com/heljary">GitHub</a> &nbsp;·&nbsp; <a href="https://heljary.github.io/cybersecurity-roadmap.com/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/97256130?u=0afae6ace301201cf5dbe30b151cf4a48f819a05&amp;v=4" width="180" alt="H A M Z A E L J A R Y GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-## 🛠️ Tech Stack & Tools
+<h2>What teams can evaluate quickly</h2>
 
-**Languages:**  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Kotlin · TypeScript · Makefile</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>33 repositories · 19 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>238 contributions · 37 active days</p></td>
+</tr>
+</table>
 
-**Frameworks & Technologies:**  
-![ASP.NET](https://img.shields.io/badge/-ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ADO.NET](https://img.shields.io/badge/-ADO.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p><sub>Software Engineer</sub></p>
 
-**Databases:**  
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+<h2>Proof at a glance</h2>
 
-**CMS & Platforms:**  
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Blogger](https://img.shields.io/badge/-Blogger-FF5722?style=flat-square&logo=blogger&logoColor=white)
-![Office 365](https://img.shields.io/badge/-Office%20365-D83B01?style=flat-square&logo=microsoft-office&logoColor=white)
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>33</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>19</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>238</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>29</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-**Cybersecurity Tools:**  
-![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)
-![Metasploit](https://img.shields.io/badge/-Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=heljary"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=heljary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97256130%3Fu%3D0afae6ace301201cf5dbe30b151cf4a48f819a05%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=heljary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97256130%3Fu%3D0afae6ace301201cf5dbe30b151cf4a48f819a05%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="H A M Z A E L J A R Y GitHub proof metrics" />
+</picture></a>
+</p>
 
-**Other Tools:**  
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<h2>Selected work</h2>
 
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=heljary&show_icons=true&theme=radical&hide_border=true)
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=heljary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97256130%3Fu%3D0afae6ace301201cf5dbe30b151cf4a48f819a05%26v%3D4&repos=heljary%2Fpfebloodbank%2Cheljary%2FTodoapp%2Cheljary%2FHMNEWS%2Cheljary%2FNOURMAD&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=heljary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97256130%3Fu%3D0afae6ace301201cf5dbe30b151cf4a48f819a05%26v%3D4&repos=heljary%2Fpfebloodbank%2Cheljary%2FTodoapp%2Cheljary%2FHMNEWS%2Cheljary%2FNOURMAD&v=recruiter-projects-1&mode=dark" width="100%" alt="H A M Z A E L J A R Y selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/heljary/pfebloodbank">pfebloodbank</a></h3>
+<p>A selected public project.</p>
+<p><sub>C# · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/heljary/pfebloodbank">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-## 🔗 Links
-- 🔐 [Cybersecurity Roadmap](https://heljary.github.io/cybersecurity-roadmap.com/)
-- 💼 [Portfolio](https://hamzaeljary-8fefa.web.app/)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/heljary/Todoapp">Todoapp</a></h3><p>TodoApp in flutter</p><p><sub>Dart · ⭐ 4</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/heljary/HMNEWS">HMNEWS</a></h3><p>HMNEWS API</p><p><sub>Dart · ⭐ 3</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/heljary/NOURMAD">NOURMAD</a></h3><p>nourmad company</p><p><sub>Dart · ⭐ 3</sub></p></td>
+</tr>
+</table>
 
-[![<username>'s 42 stats](https://badge.mediaplus.ma/greenbinary/heljary)](https://github.com/oakoudad/badge42)
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=heljary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97256130%3Fu%3D0afae6ace301201cf5dbe30b151cf4a48f819a05%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=heljary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97256130%3Fu%3D0afae6ace301201cf5dbe30b151cf4a48f819a05%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="H A M Z A E L J A R Y technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Kotlin</strong><br /><sub>32% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>15% of public code</sub></td>
+<td width="20%" align="center"><strong>Makefile</strong><br /><sub>11% of public code</sub></td>
+<td width="20%" align="center"><strong>C</strong><br /><sub>10% of public code</sub></td>
+<td width="20%" align="center"><strong>Dart</strong><br /><sub>8% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=heljary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97256130%3Fu%3D0afae6ace301201cf5dbe30b151cf4a48f819a05%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=heljary&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F97256130%3Fu%3D0afae6ace301201cf5dbe30b151cf4a48f819a05%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="H A M Z A E L J A R Y contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/heljary">GitHub</a><br /><a href="https://heljary.github.io/cybersecurity-roadmap.com/">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>H A M Z A E L J A R Y · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=heljary">GitSkins</a></sub></p>
