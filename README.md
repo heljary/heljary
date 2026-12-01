@@ -1,51 +1,26 @@
-# Hi 👋 I'm Hamza Eljary
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=heljary"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/holo-id?username=heljary&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/holo-id?username=heljary&mode=dark&v=2026-11-11" width="100%" alt="H   A   M   Z   A           E   L   J   A   R   Y's holographic collector card" />
+</picture></a>
 
-🎯 **Software Engineer**  
-📍 1337 Coding School - Essaouira, Morocco
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/holo-about?username=heljary&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/holo-about?username=heljary&mode=dark&v=2026-11-11" width="100%" alt="About H   A   M   Z   A           E   L   J   A   R   Y: Software Engineer" />
+</picture>
 
-## 🛠️ Tech Stack & Tools
+<a href="https://github.com/heljary/pfebloodbank"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/holo-card?username=heljary&i=0&r=pfebloodbank&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/holo-card?username=heljary&i=0&r=pfebloodbank&mode=dark&v=2026-11-11" width="49%" alt="pfebloodbank: " /></picture></a> <a href="https://github.com/heljary/Todoapp"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/holo-card?username=heljary&i=1&r=Todoapp&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/holo-card?username=heljary&i=1&r=Todoapp&mode=dark&v=2026-11-11" width="49%" alt="Todoapp: TodoApp in flutter" /></picture></a>
+<a href="https://github.com/heljary/HMNEWS"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/holo-card?username=heljary&i=2&r=HMNEWS&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/holo-card?username=heljary&i=2&r=HMNEWS&mode=dark&v=2026-11-11" width="49%" alt="HMNEWS: HMNEWS API " /></picture></a> <a href="https://github.com/heljary/NOURMAD"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/holo-card?username=heljary&i=3&r=NOURMAD&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/holo-card?username=heljary&i=3&r=NOURMAD&mode=dark&v=2026-11-11" width="49%" alt="NOURMAD: nourmad company" /></picture></a>
 
-**Languages:**  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/holo-stack?username=heljary&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/holo-stack?username=heljary&mode=dark&v=2026-11-11" width="100%" alt="Languages: Kotlin, TypeScript, Makefile, C, Dart, C++" />
+</picture>
 
-**Frameworks & Technologies:**  
-![ASP.NET](https://img.shields.io/badge/-ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ADO.NET](https://img.shields.io/badge/-ADO.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/holo-log?username=heljary&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/holo-log?username=heljary&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-**Databases:**  
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+<a href="https://github.com/heljary">GitHub</a> · <a href="https://heljary.github.io/cybersecurity-roadmap.com/">Website</a>
 
-**CMS & Platforms:**  
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Blogger](https://img.shields.io/badge/-Blogger-FF5722?style=flat-square&logo=blogger&logoColor=white)
-![Office 365](https://img.shields.io/badge/-Office%20365-D83B01?style=flat-square&logo=microsoft-office&logoColor=white)
-
-**Cybersecurity Tools:**  
-![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)
-![Metasploit](https://img.shields.io/badge/-Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-
-**Other Tools:**  
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=heljary&show_icons=true&theme=radical&hide_border=true)
-
-## 🔗 Links
-- 🔐 [Cybersecurity Roadmap](https://heljary.github.io/cybersecurity-roadmap.com/)
-- 💼 [Portfolio](https://hamzaeljary-8fefa.web.app/)
-
-[![<username>'s 42 stats](https://badge.mediaplus.ma/greenbinary/heljary)](https://github.com/oakoudad/badge42)
+<sub>Holo Card · collector's edition · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=heljary">GitSkins</a></sub>
