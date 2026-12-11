@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · heljary</sub></p>
 <h1>H A M Z A E L J A R Y</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>full-stack engineer</h2>
 <p>Software Engineer</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in ESSAOUIRA MOROCCO · Building at  1337 Coding School </sub></p>
